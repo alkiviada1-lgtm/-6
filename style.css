@@ -1,0 +1,79 @@
+nav {
+    background-color: lab(21.25% -27.54 22.39 / 0.904);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 35px;
+    text-align: center;
+    
+}
+
+  .center {
+    text-align: center;
+    font-size: 30px;
+    color: rgb(13, 79, 19);
+    font-weight: 500;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+
+ img:hover {
+ outline: 3.2px solid hsl(38, 42%, 15%); /* Цветная рамка */
+ transition: 1.2s;
+ border-radius: 5px;
+
+}
+
+.img {
+
+    width: 40px;
+    height: 80x;
+    align-items: center;
+    
+}
+.logo {
+font-size: 35px;
+color: rgb(245, 247, 187);
+
+}
+
+.slider{
+    background-color: cornflowerblue;
+    width: 100%;
+    height: 1000px;
+    border-radius: 5px;
+    margin: 50px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+img {
+    display:inline-block;
+    margin-top: 18px;
+    margin-bottom: 18px;
+    width: 1200px;
+    height: 470px;
+    border-radius: 10px;
+}
+
+button {
+
+    background:   lab(21.25% -27.54 22.39 / 0.904);
+    border-radius: 10px;
+    width: 250px;
+    height: 45px;
+    font-size: 22px;
+    color: rgb(245, 247, 187);
+    margin-top: 0px;
+    display:block;
+    position: relative;
+    margin:0 auto; // отцентрирует блок по центру родительского элемента
+}
+
+
+
+ 
+
